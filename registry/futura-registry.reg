@@ -1,0 +1,37 @@
+Windows Registry Editor Version 5.00
+
+; Singer Futura CE-100/CE-200 Registry Keys
+; Import this before running Futura for the first time
+
+[HKEY_CURRENT_USER\Software\Compucon]
+
+[HKEY_CURRENT_USER\Software\Compucon\Stitch & Sew]
+
+[HKEY_CURRENT_USER\Software\Futura 2.5\Futura 2.5]
+"InstallDir"="C:\\Futura"
+"DataDir"="C:\\Futura"
+"Language"="English"
+
+[HKEY_CURRENT_USER\Software\Futura 2.5\Futura 2.5\LastDesign]
+
+[HKEY_CURRENT_USER\Software\Futura 4\Futura 4]
+"InstallDir"="C:\\Futura"
+"DataDir"="C:\\Futura"
+"Language"="English"
+
+[HKEY_CURRENT_USER\Software\Futura 4\Futura 4\LastDesign]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Singer\Futura AutoPunch]
+"InstallDir"="C:\\Futura"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Singer\Futura Editing]
+"InstallDir"="C:\\Futura"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Singer\Futura HyperFont]
+"InstallDir"="C:\\Futura"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Singer\Futura Photostitch]
+"InstallDir"="C:\\Futura"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Singer\Futura AutoCrossStitch]
+"InstallDir"="C:\\Futura"
